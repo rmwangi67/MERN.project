@@ -1,0 +1,98 @@
+=== API TESTING EVIDENCE ===
+Mon Dec 14 15:54:35 UTC 2026
+=== GET TODOS ===
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 354
+ETag: W/"162-BjpZvoeI9b3b5+x+fCyiq2KMkyc"
+Date: Mon, 14 Dec 2026 15:54:35 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"_id":"6b0930a1a81bd92b0c89cca1","action":"Finish MERN Project","__v":0},{"_id":"6b0930d1a81bd92b0c89cca2","action":"Finish MERN Project","__v":0},{"_id":"6b1f9784f34e905876cf82f3","action":"check","__v":0},{"_id":"6b1fc0776994d5a235cef8e8","action":"Steghub DEV project","__v":0},{"_id":"6b1fc22a6994d5a235cef8ea","action":"Update Test Todo","__v":0}]HTTP/1.1 201 Created
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 75
+ETag: W/"4b-p7NqdmArBh2X4Nw6iTWndSxOnRw"
+Date: Mon, 14 Dec 2026 15:57:30 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"action":"StegHub Evidence Test","_id":"6b2011ea0c4d8c0db89d0823","__v":0}
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 78
+ETag: W/"4e-IFmZ7EpBJXqm3918PqyP0HW8Xkk"
+Date: Mon, 14 Dec 2026 15:58:07 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"_id":"6b2011ea0c4d8c0db89d0823","action":"StegHub Evidence Updated","__v":0}
+
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 78
+ETag: W/"4e-IFmZ7EpBJXqm3918PqyP0HW8Xkk"
+Date: Mon, 14 Dec 2026 15:59:04 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"_id":"6b2011ea0c4d8c0db89d0823","action":"StegHub Evidence Updated","__v":0}
+
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 49
+ETag: W/"31-NhsmLY0XlRxpbrC8aoudsfJ6yPg"
+Date: Mon, 14 Dec 2026 15:59:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Todo must contain 1 to 200 characters"}
+
+HTTP/1.1 400 Bad Request
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 27
+ETag: W/"1b-6lK4HpNiSs2IEiGww1x10RZQQns"
+Date: Mon, 14 Dec 2026 16:00:50 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Invalid Todo ID"}
+
+HTTP/1.1 404 Not Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 26
+ETag: W/"1a-hwodwbWGyVn+6gaESAkhR6ThSk4"
+Date: Mon, 14 Dec 2026 16:01:43 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Todo not found"}

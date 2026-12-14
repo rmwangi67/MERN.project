@@ -1,0 +1,39 @@
+=== AWS MERN DEPLOYMENT EVIDENCE ===
+Mon Dec 14 15:52:15 UTC 2026
+=== OPERATING SYSTEM ===
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.5 LTS
+Release:	24.04
+Codename:	noble
+=== NODE.JS ===
+v22.23.5
+=== NPM ===
+10.9.9
+=== APPLICATION HEALTH ===
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-9jUC78xop4QZNNdCnGYqNg6I0Bo"
+Date: Mon, 14 Dec 2026 15:52:15 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"status":"UP","service":"MERN Todo API"}
+=== DATABASE READINESS ===
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://13.60.53.118:3000
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, OPTIONS
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+ETag: W/"29-6Yd0s4LcPuQBYXkED3vC2SEaS8Q"
+Date: Mon, 14 Dec 2026 15:52:15 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"status":"READY","database":"CONNECTED"}

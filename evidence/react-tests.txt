@@ -1,0 +1,13 @@
+
+> client@0.1.0 test
+> react-scripts test --watch=false
+
+PASS src/App.test.js
+  ✓ renders the Todo application heading (118 ms)
+  ✓ displays Todo items retrieved from the API (11 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        1.158 s
+Ran all test suites.
