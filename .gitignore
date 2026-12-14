@@ -3,3 +3,5 @@ node_modules/
 client/build/
 npm-debug.log*
 .DS_Store
+
+*.backup
