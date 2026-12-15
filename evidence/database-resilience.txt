@@ -1,0 +1,67 @@
+◇ injected env (2) from .env
+=================================
+MERN DATABASE RESILIENCE TEST
+=================================
+
+Connecting to MongoDB Atlas...
+MongoDB connected successfully
+Test server running on port 5001
+
+TEST 1: DATABASE CONNECTED
+
+Endpoint: /health
+HTTP Status: 200
+Response: {"status":"UP","service":"MERN Resilience Test"}
+TEST PASSED
+
+Endpoint: /ready
+HTTP Status: 200
+Response: {"status":"READY","database":"CONNECTED"}
+TEST PASSED
+
+Endpoint: /api/test
+HTTP Status: 200
+Response: {"message":"Database connection available"}
+TEST PASSED
+
+TEST 2: DATABASE DISCONNECTED
+Test database connection closed
+
+Endpoint: /health
+HTTP Status: 200
+Response: {"status":"UP","service":"MERN Resilience Test"}
+TEST PASSED
+
+Endpoint: /ready
+HTTP Status: 503
+Response: {"status":"NOT_READY","database":"DISCONNECTED"}
+TEST PASSED
+
+Endpoint: /api/test
+HTTP Status: 503
+Response: {"error":"Database unavailable"}
+TEST PASSED
+
+TEST 3: DATABASE RECONNECTION
+MongoDB reconnected successfully
+
+Endpoint: /health
+HTTP Status: 200
+Response: {"status":"UP","service":"MERN Resilience Test"}
+TEST PASSED
+
+Endpoint: /ready
+HTTP Status: 200
+Response: {"status":"READY","database":"CONNECTED"}
+TEST PASSED
+
+Endpoint: /api/test
+HTTP Status: 200
+Response: {"message":"Database connection available"}
+TEST PASSED
+
+=================================
+ALL RESILIENCE TESTS PASSED
+=================================
+
+Test environment cleaned up
