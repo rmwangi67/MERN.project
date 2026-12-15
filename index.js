@@ -11,7 +11,7 @@ app.use(express.json());
 
 // CORS configuration
 app.use((req, res, next) => {
-  res.header('Access-Control-Allow-Origin', 'http://13.60.53.118:3000');
+  res.header('Access-Control-Allow-Origin', process.env.FRONTEND_URL);
   res.header(
     'Access-Control-Allow-Headers',
     'Origin, X-Requested-With, Content-Type, Accept'

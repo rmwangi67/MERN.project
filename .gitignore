@@ -7,3 +7,5 @@ npm-debug.log*
 *.backup
 
 evidence/aws-deployment.txt
+
+*.backup-cors
