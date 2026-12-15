@@ -1,48 +1,67 @@
-import React, { Component } from 'react';
-import axios from 'axios';
+import React, { Component } from "react";
 
 class Input extends Component {
+  state = {
+    action: "",
+    error: ""
+  };
 
-    state = {
-        action: ""
+  handleChange = (e) => {
+    this.setState({
+      action: e.target.value,
+      error: ""
+    });
+  };
+
+  addTodo = async (e) => {
+    e.preventDefault();
+
+    const action = this.state.action.trim();
+
+    if (!action || action.length > 200) {
+      this.setState({
+        error: "Todo must contain 1 to 200 characters."
+      });
+      return;
     }
 
-    addTodo = () => {
-        const task = {action: this.state.action}
+    try {
+      await this.props.addTodo(action);
 
-        if(task.action && task.action.length > 0){
-            axios.post('/api/todos', task)
-                .then(res => {
-                    if(res.data){
-                        this.props.getTodos();
-                        this.setState({action: ""})
-                    }
-                })
-                .catch(err => console.log(err))
-        }else {
-            console.log('input field required')
-        }
+      this.setState({
+        action: "",
+        error: ""
+      });
+    } catch (error) {
+      this.setState({
+        error: error.message || "Unable to add Todo."
+      });
     }
+  };
 
-    handleChange = (e) => {
-        this.setState({
-            action: e.target.value
-        })
-    }
+  render() {
+    return (
+      <form onSubmit={this.addTodo}>
+        <input
+          type="text"
+          aria-label="New Todo"
+          placeholder="Enter a Todo"
+          value={this.state.action}
+          onChange={this.handleChange}
+          maxLength={200}
+          disabled={this.props.busy}
+        />
 
-    render() {
-        let { action } = this.state;
-        return (
-            <div>
-                <input
-                    type="text"
-                    onChange={this.handleChange}
-                    value={action}
-                />
-                <button onClick={this.addTodo}>add todo</button>
-            </div>
-        )
-    }
+        <button type="submit" disabled={this.props.busy}>
+          Add Todo
+        </button>
+
+        {this.state.error && (
+          <p role="alert">{this.state.error}</p>
+        )}
+      </form>
+    );
+  }
 }
 
 export default Input;
